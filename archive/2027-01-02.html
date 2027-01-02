@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>2027.01.02 News Briefing</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-card: #121927;
+      --text: #f4f7ff;
+      --muted: #a9b5d3;
+      --accent: #79adff;
+      --chip: #213453;
+      --border: #2b3750;
+      --block: #0f1522;
+      --label: #95b9ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.48;
+    }
+    .container {
+      width: min(760px, 100%);
+      margin: 0 auto;
+      padding: 16px 14px 32px;
+    }
+    h1 { font-size: 1.38rem; margin: 8px 0 8px; }
+    h2 { font-size: 1.08rem; margin: 22px 0 12px; color: #d3e1ff; }
+    .timestamp { color: var(--muted); font-size: 0.84rem; margin-bottom: 14px; }
+    .window-note {
+      margin: 0 0 12px;
+      color: #bfd0f6;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .summary-top {
+      background: #111a2a;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .summary-top .title {
+      margin: 0 0 8px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--label);
+    }
+    .summary-top ul { margin: 0; padding-left: 18px; }
+    .summary-top li { margin: 6px 0; }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.24);
+    }
+    .meta-row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .category { color: #a7c8ff; font-weight: 700; font-size: 0.88rem; }
+    .stars { color: #ffdd7a; font-size: 0.94rem; letter-spacing: 1px; }
+    h3 { margin: 6px 0 8px; font-size: 1.04rem; line-height: 1.35; }
+    .sub { margin: 0 0 10px; font-size: 0.82rem; color: var(--muted); }
+
+    .section-block {
+      background: var(--block);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    .section-title {
+      margin: 0 0 8px;
+      color: var(--label);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1px;
+    }
+
+    .keywords { display: flex; gap: 6px; flex-wrap: wrap; }
+    .chip {
+      background: var(--chip);
+      color: #d5e7ff;
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 0.76rem;
+    }
+
+    .structured-row {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 8px;
+      margin: 6px 0;
+      align-items: start;
+    }
+    .structured-row .label {
+      color: #8eb8ff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding-top: 1px;
+    }
+    .structured-row .value {
+      color: #dfe8ff;
+      font-size: 0.85rem;
+    }
+
+    .summary-lines {
+      margin: 0;
+      padding-left: 18px;
+      color: #d9e3fb;
+      font-size: 0.86rem;
+    }
+    .summary-lines li { margin: 5px 0; }
+    .core-line { margin: 0; color: #dce6ff; font-size: 0.88rem; }
+
+    .link {
+      display: inline-block;
+      margin-top: 4px;
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .link:hover { text-decoration: underline; }
+
+    @media (min-width: 720px) {
+      .container { padding-top: 24px; }
+      h1 { font-size: 1.62rem; }
+      .card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>2027.01.02 News Briefing</h1>
+    <p class="timestamp">기준일: 2027-01-02 · 생성시각(KST): 2027.01.02 13:41</p>
+    <p class="window-note">Coverage window: past 24 hours (KST)</p>
+
+    <section class="summary-top">
+      <p class="title">오늘의 3줄 요약</p>
+      <ul><li>정책·거시경제·국제정세 중심으로 오늘의 핵심 흐름을 압축했습니다.</li><li>복수 매체가 동시 보도한 상위 이슈를 우선 배치했습니다.</li><li>반도체는 투자·생산·수요 체인 변화 중심으로 3건을 선정했습니다.</li></ul>
+    </section>
+
+    <section>
+      <h2>주요 뉴스 10선</h2>
+      
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">기술</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>&quot;AI보다 더 빨리 변해야&quot;...SK하이닉스 곽노정, 새해 화두는 &#x27;속도&#x27;</h3>
+      <p class="sub">news.jtbc.co.kr · 2027.01.02 13:37</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">SK하이닉스</span><span class="chip">진단했습니다</span><span class="chip">변곡점으로</span><span class="chip">불확실성이</span><span class="chip">AI보다</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">기술 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">곽 사장은 지금을 AI 시대의 또 다른 변곡점으로 규정하며, 기술 주도권 경쟁과 시장의 불확실성이 커지고 있다고 진단했습니다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">기술 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 6곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">SK하이닉스, 진단했습니다, 변곡점으로 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>곽 사장은 지금을 AI 시대의 또 다른 변곡점으로 규정하며, 기술 주도권 경쟁과 시장의 불확실성이 커지고 있다고 진단했습니다.</li><li>과제로는 기술과 제품의 본원적 경쟁력 강화, 글로벌화 가속, 신성장 동력 확보 세 가지를...</li><li>기술 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>SK하이닉스, 진단했습니다, 변곡점으로 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/437/0000528487?sid=101" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">정치</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>이란 &#x27;대권주자&#x27; 잘릴리 전 핵협상 대표 사망… 美 공습에 아내·아들까...</h3>
+      <p class="sub">hankookilbo.com · 2027.01.02 12:45</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">이란</span><span class="chip">IRIB방송은</span><span class="chip">1986년</span><span class="chip">대권주자</span><span class="chip">잘릴리는</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">정치 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">강경 보수 성향 정치인 잘릴리는 1986년 이란·이라크 전쟁에 참전해 &#x27;카르발라 5&#x27; 작전에서 오른쪽 다리를...</span></div><div class="structured-row"><span class="label">배경</span><span class="value">정치 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 7곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">이란, IRIB방송은, 1986년 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>강경 보수 성향 정치인 잘릴리는 1986년 이란·이라크 전쟁에 참전해 &#x27;카르발라 5&#x27; 작전에서 오른쪽 다리를...</li><li>이란 국영 IRIB방송은 그를 &quot;혁명적 인물&quot;로 기리며, 그가 생전에 정치·문화·경제·안보 전반에서 이슬람...</li><li>정치 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>이란, IRIB방송은, 1986년 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/469/0000975053?sid=104" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">국제</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>[오늘의 금시세] 미국·이스라엘 이란 재공습…지난해 전쟁 때 12% 하락...</h3>
+      <p class="sub">topstarnews.net · 2027.01.02 12:40</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">국제유가와</span><span class="chip">예상되지만</span><span class="chip">인플레이션</span><span class="chip">이스라엘</span><span class="chip">금시세의</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">국제 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">중동 분쟁과 에너지 공급 불안이 국제유가와 금시세의 주요</span></div><div class="structured-row"><span class="label">배경</span><span class="value">국제 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 1곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">국제유가와, 예상되지만, 인플레이션 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>중동 분쟁과 에너지 공급 불안이 국제유가와 금시세의 주요.</li><li>변수로 떠올랐다.</li><li>국제 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>국제유가와, 예상되지만, 인플레이션 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.topstarnews.net/news/articleView.html?idxno=16316410" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">정치</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>트럼프, 새해벽두 전쟁 불길…쿠바 나흘만에 이란 공격했다</h3>
+      <p class="sub">biz.sbs.co.kr · 2027.01.02 13:15</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">트럼프</span><span class="chip">정치적</span><span class="chip">경제적으로</span><span class="chip">적대국들을</span><span class="chip">새해벽두</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">정치 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">지난해 11월 중간선거 참패로 레임덕 위기에 직면한 트럼프 대통령이 정치적 주도권을 회복하기 위해...</span></div><div class="structured-row"><span class="label">배경</span><span class="value">정치 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 4곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">트럼프, 정치적, 경제적으로 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>지난해 11월 중간선거 참패로 레임덕 위기에 직면한 트럼프 대통령이 정치적 주도권을 회복하기 위해...</li><li>분야에서 정치적 존재감을 부각하고 성과를 내려 한다는 분석도 나온다.</li><li>정치 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>트럼프, 정치적, 경제적으로 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/374/0000552539?sid=104" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">국제</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>美 공습에 이란 인터넷 전면 차단…영공도 폐쇄</h3>
+      <p class="sub">ajunews.com · 2027.01.02 13:36</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">이란</span><span class="chip">민간항공기구</span><span class="chip">여행객들에게</span><span class="chip">폐쇄했다며</span><span class="chip">국제공항의</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">국제 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">이란 민간항공기구(CAO)는 이날 군 당국과 협의해 비행 안전을 확보하기 위해 영공을 폐쇄했다며 여행객들에게 공항 방문을 자제할 것을 당부했다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">국제 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 6곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">이란, 민간항공기구, 여행객들에게 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>이란 민간항공기구(CAO)는 이날 군 당국과 협의해 비행 안전을 확보하기 위해 영공을 폐쇄했다며 여행객들에게 공항 방문을 자제할 것을 당부했다.</li><li>앞서 CAO는 주요.</li><li>국제 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>이란, 민간항공기구, 여행객들에게 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.ajunews.com/view/20270102133315515" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">정치</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>국내 시민단체, 美 이란 재공습 규탄…“명백한 침략 행위·청해부대 확...</h3>
+      <p class="sub">dt.co.kr · 2027.01.02 13:37</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">청해부대</span><span class="chip">시민단체</span><span class="chip">전환하기</span><span class="chip">노골적인</span><span class="chip">행보라는</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">정치 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">단체는 이번 공습의 배경을 두고 “의회의 대통령 전쟁 권한 제한을 피하고 국내 정치적 국면을 전환하기 위한 노골적인 정략적 행보라는 비판을 피할 수 없다”고 지적했다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">정치 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 2곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">청해부대, 시민단체, 전환하기 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>단체는 이번 공습의 배경을 두고 “의회의 대통령 전쟁 권한 제한을 피하고 국내 정치적 국면을 전환하기 위한 노골적인 정략적 행보라는 비판을 피할 수 없다”고 지적했다.</li><li>아울러 지난달 29일 국회를 통과한 청해부대...</li><li>정치 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>청해부대, 시민단체, 전환하기 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/029/0003067300?sid=104" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">정치</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>여소야대 새의회 이틀전 공습…민주 &quot;모든 수단 동원해 저지할 것&quot;</h3>
+      <p class="sub">yonhapnewstv.co.kr · 2027.01.02 13:00</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">민주</span><span class="chip">캘리포니아</span><span class="chip">탄핵소추안을</span><span class="chip">하원의원은</span><span class="chip">하원의원과</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">정치 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">정치 전문매체 더 힐에 따르면 민주당 내에서도 진보 성향인 로 카나(민주·캘리포니아) 하원의원은 앤절라 곤잘러스 토레스(민주·캘리포니아) 하원의원과 함께 오는 3일 개원에 맞춰 탄핵소추안을 발의할 계획이라고...</span></div><div class="structured-row"><span class="label">배경</span><span class="value">정치 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 5곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">민주, 캘리포니아, 탄핵소추안을 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>정치 전문매체 더 힐에 따르면 민주당 내에서도 진보 성향인 로 카나(민주·캘리포니아) 하원의원은 앤절라 곤잘러스 토레스(민주·캘리포니아) 하원의원과 함께 오는 3일 개원에 맞춰 탄핵소추안을 발의할 계획이라고...</li><li>주요 수치와 일정이 추가 보도에서 점차 구체화되고 있습니다.</li><li>정치 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>민주, 캘리포니아, 탄핵소추안을 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/422/0000942064?sid=104" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">경제</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>이란 공습 재개에 국제유가 100달러 경고등…에너지 공급망 비상</h3>
+      <p class="sub">econovill.com · 2027.01.02 13:28</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">에너지</span><span class="chip">국제유가</span><span class="chip">100달러</span><span class="chip">군사작전의</span><span class="chip">가격에만</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">경제 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">◆ 유가 상승, 물가·금리·증시로 파급…글로벌 경제 부담 국제유가 상승은 에너지 가격에만 머물지 않는다....</span></div><div class="structured-row"><span class="label">배경</span><span class="value">경제 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 1곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">에너지, 국제유가, 100달러 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>◆ 유가 상승, 물가·금리·증시로 파급…글로벌 경제 부담 국제유가 상승은 에너지 가격에만 머물지 않는다....</li><li>중동발 불안이 국제 에너지 시장과 국내 경제에 미칠 영향은 향후 군사작전의 범위와 지속 기간, 호르무즈...</li><li>경제 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>에너지, 국제유가, 100달러 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.econovill.com/news/articleView.html?idxno=763173" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">국제</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수</h3>
+      <p class="sub">yeongnam.com · 2027.01.02 13:18</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">반도체</span><span class="chip">상승에</span><span class="chip">따른</span><span class="chip">커질</span><span class="chip">있다</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">국제 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">사태가 장기화할 경우 국제유가 상승에 따른 물가 부담이 커질 수 있다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">국제 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 1곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">반도체, 상승에, 따른 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>사태가 장기화할 경우 국제유가 상승에 따른 물가 부담이 커질 수 있다.</li><li>4일 새해 첫 거래를 앞둔 국내...</li><li>국제 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>반도체, 상승에, 따른 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.yeongnam.com/web/view.php?key=20270102022220202" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">경제</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>트럼프 &quot;이란 최고지도자 사망 확률 50~70%&quot; [미, 이란戰 재개]</h3>
+      <p class="sub">fnnews.com · 2027.01.02 13:35</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">이란을</span><span class="chip">이란</span><span class="chip">고사시키겠다던</span><span class="chip">최고지도자</span><span class="chip">제재만으로</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">경제 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">그는 경제 제재만으로 이란을 꺾기에는 시간이 너무 오래 걸린다고 판단했으며, 무력 동원을 더 선호한다는 말도 했다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">경제 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 3곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">이란을, 이란, 고사시키겠다던 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>그는 경제 제재만으로 이란을 꺾기에는 시간이 너무 오래 걸린다고 판단했으며, 무력 동원을 더 선호한다는 말도 했다.</li><li>경제적 압박으로 이란을 고사시키겠다던 기존 작전이 사실상 실패했음을 인정한 발언으로...</li><li>경제 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>이란을, 이란, 고사시키겠다던 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/014/0005627670?sid=104" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    </section>
+
+    <section>
+      <h2>반도체 뉴스 3선</h2>
+      
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">기술</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>&quot;AI보다 더 빨리 변해야&quot;...SK하이닉스 곽노정, 새해 화두는 &#x27;속도&#x27;</h3>
+      <p class="sub">news.jtbc.co.kr · 2027.01.02 13:37</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">SK하이닉스</span><span class="chip">진단했습니다</span><span class="chip">변곡점으로</span><span class="chip">불확실성이</span><span class="chip">AI보다</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">기술 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">곽 사장은 지금을 AI 시대의 또 다른 변곡점으로 규정하며, 기술 주도권 경쟁과 시장의 불확실성이 커지고 있다고 진단했습니다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">기술 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 6곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">SK하이닉스, 진단했습니다, 변곡점으로 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>곽 사장은 지금을 AI 시대의 또 다른 변곡점으로 규정하며, 기술 주도권 경쟁과 시장의 불확실성이 커지고 있다고 진단했습니다.</li><li>과제로는 기술과 제품의 본원적 경쟁력 강화, 글로벌화 가속, 신성장 동력 확보 세 가지를...</li><li>기술 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>SK하이닉스, 진단했습니다, 변곡점으로 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://n.news.naver.com/mnews/article/437/0000528487?sid=101" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">반도체</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...</h3>
+      <p class="sub">newsclaim.co.kr · 2027.01.02 07:34</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">반도체</span><span class="chip">HBM</span><span class="chip">SK하이닉스</span><span class="chip">삼성전자</span><span class="chip">파운드리</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">반도체 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">퀄컴 크리스티아노 아몬 최고경영자는 6일 CES 파운드리 기조연설에서 피지컬 AI 전략을 소개합니다.</span></div><div class="structured-row"><span class="label">배경</span><span class="value">반도체 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 1곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">반도체, HBM, SK하이닉스 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>퀄컴 크리스티아노 아몬 최고경영자는 6일 CES 파운드리 기조연설에서 피지컬 AI 전략을 소개합니다.</li><li>삼성전자와 SK하이닉스는 HBM4 공급을 늘리면서 HBM4E 양산에 들어간 상태입니다.</li><li>반도체 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>반도체, HBM, SK하이닉스 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    <article class="card">
+      <div class="meta-row">
+        <span class="category">반도체</span>
+        <span class="stars">★★★★★</span>
+      </div>
+
+      <h3>SK하이닉스, 전략·영업 조직 그룹 본사로… 강남엔 신사옥 추진</h3>
+      <p class="sub">newscj.com · 2027.01.02 13:08</p>
+
+      <div class="section-block">
+        <p class="section-title">주요 키워드</p>
+        <div class="keywords"><span class="chip">반도체</span><span class="chip">SK하이닉스</span><span class="chip">SK이노베이션</span><span class="chip">SK그룹의</span><span class="chip">무게중심이</span></div>
+      </div>
+
+      <div class="section-block">
+        <p class="section-title">한줄 핵심</p>
+        <p class="core-line">반도체 이슈가 정책·시장 반응에 미치는 영향이 커진 국면입니다.</p>
+      </div>
+
+      <div class="section-block structured-box">
+        <p class="section-title">구조화 요약</p>
+        <div class="structured-row"><span class="label">핵심</span><span class="value">에너지·화학에서 반도체로 이동한 SK그룹의 사업 무게중심이 계열사 사무공간 재배치에도 반영된 것으로...</span></div><div class="structured-row"><span class="label">배경</span><span class="value">반도체 현안의 연장선에서 파급 범위가 커진 이슈입니다.</span></div><div class="structured-row"><span class="label">확산</span><span class="value">주요 매체 2곳에서 후속 보도를 이어가고 있습니다.</span></div><div class="structured-row"><span class="label">포인트</span><span class="value">반도체, SK하이닉스, SK이노베이션 등 핵심 변수의 방향성이 관전 포인트입니다.</span></div><div class="structured-row"><span class="label">종합</span><span class="value">단기 반응보다 후속 발표와 실행 단계에서의 변화 확인이 중요합니다.</span></div>
+      </div>
+
+      <div class="section-block lines-box">
+        <p class="section-title">기사 요약 5줄</p>
+        <ol class="summary-lines"><li>에너지·화학에서 반도체로 이동한 SK그룹의 사업 무게중심이 계열사 사무공간 재배치에도 반영된 것으로...</li><li>반도체 생산시설이 있는 경기 이천 본사는 그대로 유지한다.</li><li>반도체 분야의 의사결정과 일정에 직접 영향을 줄 수 있는 내용입니다.</li><li>반도체, SK하이닉스, SK이노베이션 중심으로 이해관계자들의 해석이 엇갈리고 있습니다.</li><li>후속 발표에서 수치·일정·집행 방식이 구체화되는지가 중요합니다.</li></ol>
+      </div>
+
+      <a class="link" href="https://www.newscj.com/news/articleView.html?idxno=3463038" target="_blank" rel="noopener noreferrer">기사 원문 보기</a>
+    </article>
+    
+    </section>
+  </main>
+</body>
+</html>
